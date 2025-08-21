@@ -1,0 +1,34 @@
+Atencao:
+
+
+Placa MAE:
+	3 DIspositivos nativos:
+	2 ATMEGA 328PB(ARDUINO UNO)
+	1 ATSAM3X porta nativa( Caso o dispositivo seja programado com "Programming Port" ir'a travar
+							codigos invalidos podem trabar o dispositivo
+	
+	>> Processo de recuperacao do ATSAM3x <<
+	1 desligue o data logger
+	2 abra a tampa traseira
+	3 localiza o botao reset vermelho no centro da placa mae
+	4 pressione o botao e segure
+	5 religue o datalogger
+	6 aguarde 10 segundo e solte o botao
+	7 faca upload de qualquer codigo
+	8 desligue o data logger e aguarde 20 segundos
+	9 o ATSAM so ira funcionar apos reiniciar o data loger se nao reiniciar nao funciona
+
+Dispositivos TTL:
+	Comando
+	ls -l /dev/tty*
+	sao os dispositivos dialout
+
+	>> AMA0 - NAO SEI ( provavelmente bluetooth)
+	>> ACM0 - Porta nativa do SAM3X
+	>> USB0 - ATmega328
+	>> USB1 - Serial Programacao Fonte
+
+Dispositivo I2C:
+	Comando
+	sudo i2cdetect -y 1
+	
